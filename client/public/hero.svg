@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 70 1600 780" preserveAspectRatio="xMidYMid slice">
+  <!-- Hero background: a home with appliances on both sides and a calm middle for the headline. -->
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4ece0"/>
+      <stop offset="1" stop-color="#e8dccb"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c3925f"/>
+      <stop offset="1" stop-color="#a8774a"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e3e6eb"/>
+      <stop offset=".45" stop-color="#fbfcfd"/>
+      <stop offset="1" stop-color="#d4d8df"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e6e8ee"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fd3f0"/>
+      <stop offset="1" stop-color="#dff1fa"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".4" cy=".35" r=".7">
+      <stop offset="0" stop-color="#6d6a9c"/>
+      <stop offset="1" stop-color="#231b4d"/>
+    </radialGradient>
+    <radialGradient id="lamp" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff6d6" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff6d6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Room -->
+  <rect width="1600" height="900" fill="url(#wall)"/>
+  <rect y="690" width="1600" height="18" fill="#d8c6ae"/>
+  <rect y="708" width="1600" height="192" fill="url(#floor)"/>
+  <g stroke="#93653c" stroke-width="2" opacity=".45">
+    <path d="M0 760h1600M0 820h1600M0 870h1600"/>
+    <path d="M140 708v52M520 760v60M300 820v50M880 708v52M1180 760v60M980 820v50M1420 708v52M700 870v30M1300 870v30"/>
+  </g>
+
+  <!-- Middle: window, plant and lamp (kept quiet behind the headline) -->
+  <rect x="610" y="150" width="380" height="330" rx="10" fill="#fff" stroke="#d6c4ac" stroke-width="6"/>
+  <rect x="630" y="170" width="340" height="290" fill="url(#sky)"/>
+  <path d="M630 400q80-60 170-20t170-30v110H630z" fill="#b5dfa0"/>
+  <path d="M800 170v290M630 315h340" stroke="#fff" stroke-width="10"/>
+  <rect x="595" y="476" width="410" height="16" rx="4" fill="#d6c4ac"/>
+  <circle cx="1060" cy="300" r="140" fill="url(#lamp)"/>
+
+  <!-- Left: refrigerator -->
+  <g>
+    <ellipse cx="215" cy="712" rx="140" ry="12" fill="#000" opacity=".12"/>
+    <rect x="90" y="215" width="250" height="490" rx="18" fill="url(#steel)" stroke="#b9bec8" stroke-width="3"/>
+    <path d="M90 395h250" stroke="#b9bec8" stroke-width="3"/>
+    <rect x="300" y="250" width="12" height="110" rx="6" fill="#9aa1ad"/>
+    <rect x="300" y="425" width="12" height="170" rx="6" fill="#9aa1ad"/>
+    <rect x="120" y="248" width="70" height="44" rx="6" fill="#231b4d"/>
+    <text x="155" y="278" fill="#7fe0ff" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">4°</text>
+    <circle cx="165" cy="440" r="13" fill="#ffc436"/>
+    <rect x="135" y="455" width="60" height="44" rx="4" fill="#d81e5b" opacity=".85" transform="rotate(-4 165 477)"/>
+  </g>
+
+  <!-- Left: counter with microwave and chimney hood -->
+  <g>
+    <path d="M400 150h80v120l70 70v24H330v-24l70-70z" fill="url(#steel)" stroke="#b9bec8" stroke-width="3"/>
+    <rect x="340" y="352" width="200" height="10" rx="3" fill="#9aa1ad"/>
+    <rect x="360" y="535" width="230" height="170" fill="#3a3170"/>
+    <path d="M475 545v150" stroke="#2a2357" stroke-width="3"/>
+    <rect x="445" y="600" width="18" height="6" rx="3" fill="#c9c5ea"/>
+    <rect x="487" y="600" width="18" height="6" rx="3" fill="#c9c5ea"/>
+    <rect x="352" y="520" width="246" height="18" rx="4" fill="#e9e6f2"/>
+    <rect x="380" y="425" width="190" height="96" rx="10" fill="url(#white)" stroke="#b9bec8" stroke-width="3"/>
+    <rect x="395" y="440" width="120" height="66" rx="6" fill="url(#glass)"/>
+    <path d="M405 452l40 0" stroke="#fff" stroke-width="4" opacity=".35" stroke-linecap="round"/>
+    <rect x="528" y="442" width="30" height="16" rx="3" fill="#231b4d"/>
+    <circle cx="543" cy="478" r="6" fill="#9aa1ad"/>
+    <circle cx="543" cy="496" r="6" fill="#9aa1ad"/>
+  </g>
+
+  <!-- Right: split air conditioner with airflow -->
+  <g>
+    <rect x="1180" y="120" width="330" height="100" rx="22" fill="url(#white)" stroke="#b9bec8" stroke-width="3"/>
+    <path d="M1200 185h290" stroke="#b9bec8" stroke-width="3"/>
+    <path d="M1215 200h260" stroke="#d6d9e0" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="1480" cy="148" r="6" fill="#2ecc71"/>
+    <text x="1430" y="156" fill="#7a8292" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">24°</text>
+    <g fill="none" stroke="#8fd3f5" stroke-width="5" stroke-linecap="round" opacity=".8">
+      <path d="M1240 240q20 25 0 50t0 50"/>
+      <path d="M1345 240q20 25 0 50t0 50"/>
+      <path d="M1450 240q20 25 0 50t0 50"/>
+    </g>
+  </g>
+
+  <!-- Right: water purifier on the wall -->
+  <g>
+    <rect x="1110" y="330" width="96" height="150" rx="14" fill="url(#white)" stroke="#b9bec8" stroke-width="3"/>
+    <rect x="1126" y="348" width="64" height="70" rx="8" fill="#cfeaf7"/>
+    <path d="M1126 395q16-10 32 0t32 0v23h-64z" fill="#7fc8ec"/>
+    <circle cx="1158" cy="440" r="7" fill="#3a3170"/>
+    <path d="M1158 480v22" stroke="#9aa1ad" stroke-width="6" stroke-linecap="round"/>
+    <path d="M1158 512v14" stroke="#8fd3f5" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right: front-load washing machine -->
+  <g>
+    <ellipse cx="1395" cy="712" rx="135" ry="12" fill="#000" opacity=".12"/>
+    <rect x="1275" y="440" width="240" height="265" rx="16" fill="url(#white)" stroke="#b9bec8" stroke-width="3"/>
+    <path d="M1275 495h240" stroke="#b9bec8" stroke-width="3"/>
+    <rect x="1295" y="458" width="70" height="22" rx="5" fill="#231b4d"/>
+    <circle cx="1460" cy="469" r="12" fill="#e6e8ee" stroke="#9aa1ad" stroke-width="3"/>
+    <circle cx="1495" cy="469" r="5" fill="#d81e5b"/>
+    <circle cx="1395" cy="600" r="80" fill="#e6e8ee" stroke="#9aa1ad" stroke-width="5"/>
+    <circle cx="1395" cy="600" r="60" fill="url(#glass)"/>
+    <path d="M1350 610q22-20 45 0t45 0" fill="none" stroke="#8fd3f5" stroke-width="6" stroke-linecap="round"/>
+    <path d="M1365 570q15-12 30-12" fill="none" stroke="#fff" stroke-width="5" opacity=".35" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right: plant -->
+  <g>
+    <path d="M1170 640h70l-10 70h-50z" fill="#d81e5b"/>
+    <path d="M1205 640q-40-60-5-120M1205 640q30-50 60-70M1205 640q-50-20-70-60" fill="none" stroke="#3f8f4a" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="1200" cy="520" rx="16" ry="30" fill="#4caf50"/>
+    <ellipse cx="1262" cy="570" rx="26" ry="13" fill="#4caf50" transform="rotate(-30 1262 570)"/>
+    <ellipse cx="1138" cy="582" rx="26" ry="13" fill="#4caf50" transform="rotate(35 1138 582)"/>
+  </g>
+</svg>
